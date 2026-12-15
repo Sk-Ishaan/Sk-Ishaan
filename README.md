@@ -33,13 +33,13 @@ ishaan = {
     # Personal Matrix
     "personal_info": {
         "name": "Sk. Ishaan",
-        "location": "West Bengal, India",
+        "location": "India",
         "role": "Python Developer",
         "languages": ["Python"]
     },
     # Current Mission
     "current_focus": [
-        "Writing clean code",
+        "Zero bugs, zero stress.",
         "Building cool projects",
         "Learning new technologies"
     ]
