@@ -1,11 +1,39 @@
-Show Code
-Download diagram SVG
-python
+<h1 align="center">SK. ISHAAN</h1>
+
+<p align="center">
+  <b>Python Developer • Problem Solver • Tech Enthusiast</b>
+</p>
+
+<p align="center">
+  <i>"Arise, awake, and stop not until the goal is reached"</i>
+</p>
+
+<pre align="center">
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║                 Welcome to my Code Universe!                 ║
+║                                                              ║
+║      West Bengal, India  •  Code-Driven  •  Always Learning  ║
+║                                                              ║
+║           "Build with purpose, code with passion"            ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+</pre>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Sk-Ishaan&label=PROFILE%20VIEWS&color=e05d44&style=flat-square" alt="Profile Views" />
+</p>
+
+---
+
+<h2 align="center">System.getCurrentStatus()</h2>
+
+<pre lang="python">
 ishaan = {
     # Personal Matrix
     "personal_info": {
         "name": "Sk. Ishaan",
-        "location": "India",
+        "location": "West Bengal, India",
         "role": "Python Developer",
         "languages": ["Python"]
     },
@@ -16,7 +44,7 @@ ishaan = {
         "Learning new technologies"
     ]
 }
-Use code with caution.
+</pre>
 
 <!--
 **Sk-Ishaan/Sk-Ishaan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
