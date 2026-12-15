@@ -11,11 +11,11 @@
 <pre align="center">
 ╔══════════════════════════════════════════════════════════════╗
 ║                                                              ║
-║                 Welcome to my Code Universe!                 ║
+║                 Welcome to my Code verse!                    ║
 ║                                                              ║
-║                 • India •  Always Learning                   ║
+║                 • India  • Always Learning                   ║
 ║                                                              ║
-║           "Build with purpose, code with passion"            ║
+║                  "Zero bugs, zero stress."                   ║
 ║                                                              ║
 ╚══════════════════════════════════════════════════════════════╝
 </pre>
