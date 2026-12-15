@@ -1,11 +1,10 @@
 <h1 align="center">SK. ISHAAN</h1>
 
 <p align="center">
-  <b>Python Developer • Problem Solver • Tech Enthusiast</b>
+  <b>Python Developer • Problem Solver</b>
 </p>
 
 <p align="center">
-  <i>"Arise, awake, and stop not until the goal is reached"</i>
 </p>
 
 <pre align="center">
