@@ -13,7 +13,7 @@
 ║                                                              ║
 ║                 Welcome to my Code Universe!                 ║
 ║                                                              ║
-║      West Bengal, India  •  Code-Driven  •  Always Learning  ║
+║                 • India •  Always Learning                   ║
 ║                                                              ║
 ║           "Build with purpose, code with passion"            ║
 ║                                                              ║
